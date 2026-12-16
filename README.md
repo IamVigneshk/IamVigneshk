@@ -1,57 +1,71 @@
-# Vignesh Kondeti
+```console
+┌─────────────────────────────────────────────────────────────────────────┐
+│  vignesh@interdict:~$ whoami --verbose                                  │
+│                                                                         │
+│  handle   : @IamVigneshk (Vignesh Kondeti)                              │
+│  domain   : AI-Applied Cybersecurity · Autonomous SOC · Security RAG    │
+│  research : LOTL Telemetry Audits · Low-FPR Calibration · PQC           │
+│  live     : https://interdict.in  |  arXiv:2612.22030                   │
+└─────────────────────────────────────────────────────────────────────────┘
+```
 
-**Security AI Engineer & Cybersecurity Researcher**  
-Autonomous SOCs · Security RAG · LOTL Detection Audits · Offensive & Post-Quantum Security
-
-[`interdict.in`](https://interdict.in) · [`arXiv:2612.22030`](https://arxiv.org/abs/2612.22030) · [`LinkedIn`](https://www.linkedin.com/in/vignesh1432) · [`vigneshk1432@gmail.com`](mailto:vigneshk1432@gmail.com) · ![Views](https://komarev.com/ghpvc/?username=IamVigneshk&label=views&color=555555&style=flat-square)
-
----
-
-### Focus
-
-I build **policy-gated AI systems for security operations** and audit how security ML behaves under real-world telemetry constraints.
-
-- **Autonomous SOC & Security AI:** Multi-agent alert investigation and containment ([`interdict.in`](https://interdict.in)), Kùzu-backed security graphs with MCP, and Dual-RAG retrieval.
-- **Empirical Detection Audits:** Diagnosing label circularity, host leakage, and low-FPR calibration collapse in living-off-the-land telemetry.
-- **Offensive & Cryptography:** Payload/binary obfuscation research, automated attack surface enumeration, and post-quantum PKI tooling.
-
----
-
-### Research
-
-**Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry**  
-[`arXiv:2612.22030`](https://arxiv.org/abs/2612.22030) · [`lotl-telemetry-eval-audit`](https://github.com/IamVigneshk/lotl-telemetry-eval-audit)  
-Audited 82,243 Windows Sysmon/Security events and DARPA OpTC across sparse ML, frozen dense encoders, and 1,404 `pySigma` rules.
+<div align="center">
+  <a href="https://interdict.in"><img src="https://img.shields.io/badge/web-interdict.in-b8bb26?style=flat-square&labelColor=282828" alt="interdict.in" /></a>
+  <a href="https://arxiv.org/abs/2612.22030"><img src="https://img.shields.io/badge/paper-arXiv:2612.22030-fb4934?style=flat-square&labelColor=282828" alt="arXiv" /></a>
+  <a href="https://www.linkedin.com/in/vignesh1432"><img src="https://img.shields.io/badge/linkedin-vignesh1432-83a598?style=flat-square&labelColor=282828" alt="LinkedIn" /></a>
+  <a href="mailto:vigneshk1432@gmail.com"><img src="https://img.shields.io/badge/mail-vigneshk1432%40gmail.com-fabd2f?style=flat-square&labelColor=282828" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=IamVigneshk&label=hits&color=fe8019&style=flat-square" alt="Profile Views" />
+</div>
 
 ---
 
-### Selected Work
+### `$ cat research/beyond_pooled_auc.txt`
 
-- **[`interdict.in`](https://interdict.in)** / `Autonomous_SOC` — Sovereign multi-agent SOC platform on Microsoft Sentinel & Azure AI Foundry with deterministic policy gating.
-- **[`lotl-telemetry-eval-audit`](https://github.com/IamVigneshk/lotl-telemetry-eval-audit)** — Diagnostic audit scripts, `pySigma` evaluation, DARPA OpTC probes, and blinded adjudication manifests.
-- **[`graph-security-dashboard`](https://github.com/IamVigneshk/graph-security-dashboard)** — Security graph dashboard powered by Kùzu DB and a custom MCP server.
-- **[`Threat_Detection_Arch`](https://github.com/IamVigneshk/Threat_Detection_Arch)** — Autonomous threat detection & response architecture using a Dual-RAG Cyber Knowledge Brain.
-- **`VenomXObfuscation`** / **`APK_Obsufucation`** — Payload and binary obfuscation research in TypeScript, Python, and C++.
-- **[`PQC`](https://github.com/IamVigneshk/PQC)** — Post-quantum cryptography migration scoring and PKI tooling.
-
----
-
-### Stack
-
-`Python` · `FastAPI` · `Multi-Agent Systems` · `Hybrid & Graph RAG (Kùzu, Neo4j)` · `MCP` · `ONNX` · `Microsoft Sentinel (KQL)` · `Defender XDR` · `Sigma / pySigma` · `Sysmon` · `Splunk` · `Cribl` · `NIST PQC`
+```text
+TITLE   : Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution,
+          and Low-FPR Calibration Collapse in LOTL Telemetry
+ID      : arXiv:2612.22030
+REPO    : github.com/IamVigneshk/lotl-telemetry-eval-audit
+CORPUS  : 82,243 Windows Sysmon/Security events + DARPA OpTC (n=820)
+FINDING : Heuristic labels, host leakage, and background dilution inflate pooled
+          ROC-AUC while collapsing low-FPR calibration in real deployment.
+```
 
 ---
 
-### Activity
+### `$ ls -l ~/projects/`
+
+```text
+drwxr-xr-x  interdict.in               -> Sovereign Autonomous SOC (Sentinel + Azure AI Foundry)
+drwxr-xr-x  lotl-telemetry-eval-audit  -> pySigma, DARPA OpTC probes & blinded audit manifests
+drwxr-xr-x  graph-security-dashboard   -> Security graph dashboard with Kùzu DB & MCP server
+drwxr-xr-x  Threat_Detection_Arch      -> Dual-RAG Cyber Knowledge Brain architecture
+drwxr-xr-x  VenomXObfuscation          -> Payload & binary obfuscation research (TS / Py / C++)
+drwxr-xr-x  PQC                        -> Post-Quantum Cryptography migration & PKI tooling
+```
+
+---
+
+### `$ env | grep -E "AI|SEC|PQC"`
+
+```ini
+SECURITY_AI="Python, FastAPI, Multi-Agent Orchestration, Hybrid RAG (BM25+Dense+RRF), Graph RAG (Kùzu/Neo4j), MCP, ONNX"
+DETECTION="Microsoft Sentinel (KQL), Defender XDR, Sigma/pySigma, Sysmon, Splunk, Cribl, Suricata"
+OFFENSIVE_PQC="PenTest+, Obfuscation, BloodHound, Volatility, Burp Suite, NIST PQC, EJBCA"
+```
+
+---
+
+### `$ telemetry --render`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=IamVigneshk&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamVigneshk&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=IamVigneshk&show_icons=true&theme=gruvbox&hide_border=true" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamVigneshk&layout=compact&theme=gruvbox&hide_border=true" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=IamVigneshk&theme=transparent&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=IamVigneshk&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
 
 <br/><br/>
 

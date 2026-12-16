@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none">
+  <!-- Hard Brutalist Offset Shadow -->
+  <rect x="14" y="14" width="876" height="206" fill="#16FF57" stroke="#111111" stroke-width="3"/>
+  <!-- Main Brutalist Panel -->
+  <rect x="6" y="6" width="876" height="206" fill="#0B0C0C" stroke="#111111" stroke-width="3"/>
+  <!-- Top Bar -->
+  <rect x="6" y="6" width="876" height="36" fill="#121515" stroke="#2A2F31" stroke-width="2"/>
+  <rect x="20" y="17" width="12" height="12" fill="#16FF57" stroke="#111111" stroke-width="1.5"/>
+  <text x="42" y="28" fill="#F2F5F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1.5">IAMVIGNESHK // SECURITY_AI &amp; SYSTEMS</text>
+  <rect x="698" y="13" width="170" height="22" fill="#16FF57"/>
+  <text x="783" y="28" text-anchor="middle" fill="#0B0C0C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1">INTERDICT.IN // LIVE</text>
+
+  <!-- Eyebrow -->
+  <text x="28" y="74" fill="#45FF80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">00 // OPERATOR_PROFILE</text>
+
+  <!-- Name -->
+  <text x="28" y="120" fill="#F2F5F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="38" font-weight="800" letter-spacing="-1">VIGNESH KONDETI</text>
+
+  <!-- Subtitle -->
+  <text x="28" y="150" fill="#9AA3A6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="500">AI-Applied Cybersecurity · Autonomous SOC · Security RAG · Offensive &amp; PQC</text>
+
+  <!-- Bottom Brutalist Pills -->
+  <rect x="28" y="170" width="166" height="26" fill="#121515" stroke="#45FF80" stroke-width="1.5"/>
+  <text x="111" y="187" text-anchor="middle" fill="#45FF80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">MULTI-AGENT SOC</text>
+
+  <rect x="206" y="170" width="154" height="26" fill="#121515" stroke="#2A2F31" stroke-width="1.5"/>
+  <text x="283" y="187" text-anchor="middle" fill="#F2F5F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">DUAL-RAG / KÙZU</text>
+
+  <rect x="372" y="170" width="176" height="26" fill="#121515" stroke="#2A2F31" stroke-width="1.5"/>
+  <text x="460" y="187" text-anchor="middle" fill="#F2F5F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">LOTL TELEMETRY</text>
+
+  <rect x="560" y="170" width="144" height="26" fill="#121515" stroke="#2A2F31" stroke-width="1.5"/>
+  <text x="632" y="187" text-anchor="middle" fill="#F2F5F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">POST-QUANTUM</text>
+
+  <rect x="716" y="170" width="152" height="26" fill="#16FF57"/>
+  <text x="792" y="187" text-anchor="middle" fill="#0B0C0C" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800">ARXIV:2612.22030</text>
+</svg>

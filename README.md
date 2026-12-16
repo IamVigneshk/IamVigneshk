@@ -1,82 +1,77 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2922,100:10b981&height=180&section=header&text=Vignesh%20Kondeti&fontSize=42&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=Security%20AI%20Engineer%20%E2%80%A2%20Cybersecurity%20Researcher%20%E2%80%A2%20Systems%20Thinker&descAlignY=60&descSize=16" width="100%" />
-
-<!-- Dynamic Typing Tagline -->
-<a href="https://github.com/IamVigneshk">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=34D399&center=true&vCenter=true&width=720&lines=Building+Autonomous+SOCs+%26+Security+RAG+Pipelines;Auditing+Why+Security+ML+Fails+at+Low+FPR;Offensive+Security+Roots+%E2%86%92+Detection+Engineering;Post-Quantum+Cryptography+%26+Resilient+Systems" alt="Typing SVG" />
-</a>
+<!-- Neobrutalist Hero Banner (interdict.in aesthetic) -->
+<img src="./assets/hero-brutalist.svg" alt="Vignesh Kondeti — Neobrutalist Profile Banner" width="100%" />
 
 <br/>
 
-<!-- Social & Metrics Badges -->
+<!-- Sharp-Edged Action Badges -->
 <p>
+  <a href="https://interdict.in">
+    <img src="https://img.shields.io/badge/AUTONOMO_SOC-interdict.in-16FF57?style=flat-square&labelColor=0B0C0C" alt="interdict.in" />
+  </a>
   <a href="https://arxiv.org/abs/2612.22030">
-    <img src="https://img.shields.io/badge/arXiv-2612.22030-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv Paper" />
+    <img src="https://img.shields.io/badge/PAPER-arXiv:2612.22030-F2F5F6?style=flat-square&labelColor=0B0C0C" alt="arXiv Paper" />
   </a>
   <a href="https://www.linkedin.com/in/vignesh1432">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-vignesh1432-0A66C2?style=flat-square&labelColor=0B0C0C" alt="LinkedIn" />
   </a>
   <a href="mailto:vigneshk1432@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vigneshk1432%40gmail.com-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-vigneshk1432%40gmail.com-45FF80?style=flat-square&labelColor=0B0C0C" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=IamVigneshk&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=IamVigneshk&label=VIEWS&color=16FF57&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-### 🧠 About Me — Thinker, Researcher & Builder
+### `01 /` WHOAMI
 
-I work at the intersection of **Applied AI** and **Cybersecurity**—designing multi-agent SOC pipelines, domain-specific retrieval systems (RAG / Graph RAG), and detection architectures grounded in offensive security.
+```yaml
+operator: Vignesh Kondeti (@IamVigneshk)
+focus:    AI-Applied Cybersecurity · Autonomous SOC · Security RAG · Detection Audits
+roots:    Offensive Security · Obfuscation · Post-Quantum Cryptography
+```
 
-I care about **why security systems fail in reality**, not just benchmark numbers:
-- 🔬 **Research:** Auditing label circularity, host leakage, and low-FPR calibration collapse in living-off-the-land (LOTL) detection.
-- 🤖 **Security AI:** Architecting 5-agent autonomous SOC workflows (`< 8 min` containment) and hybrid multi-channel log retrievers.
-- 🛡️ **Detection & Resilience:** Translating adversary tradecraft (ransomware, LOTL, AD exploitation) into high-signal KQL/Sigma detections, automated recovery, and post-quantum PKI.
-- 🏴‍☠️ **Offensive Roots:** 2nd Place Interstate CTF, CompTIA PenTest+, HTB/THM—offensive intuition informs every detector I build.
+I build **deterministic, policy-gated AI systems for security operations** and audit why security ML breaks under real telemetry constraints. Most of my work lives where **multi-agent orchestration**, **graph/hybrid retrieval**, and **adversarial tradecraft** meet.
 
 ---
 
-### 📄 Featured Research
+### `02 /` RESEARCH_&_PUBLICATIONS
 
-> **Beyond Pooled AUC: Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry**  
-> *Vignesh Kondeti, Niruban R, Krishna Gupta* · [`arXiv:2612.22030`](https://arxiv.org/abs/2612.22030)
+> **`BEYOND POOLED AUC` — Diagnosing Label Circularity, Background Dilution, and Low-FPR Calibration Collapse in LOTL Telemetry**  
+> `arXiv:2612.22030` · [`lotl-telemetry-eval-audit`](https://github.com/IamVigneshk/lotl-telemetry-eval-audit)
 >
-> Audited LOTL detection across an **82,243-event** Windows Sysmon/Security replay corpus and the **DARPA OpTC** benchmark—demonstrating how heuristic label circularity, host leakage, and background dilution inflate pooled ROC-AUC while collapsing low-FPR calibration in deployment.
+> Audited living-off-the-land detection across **82,243** Windows Sysmon/Security events and **DARPA OpTC**—proving how heuristic label circularity, host leakage, and background dilution inflate pooled ROC-AUC while collapsing low-FPR calibration in production.
 
 ---
 
-### 🛠️ Selected Systems & Projects
+### `03 /` SELECTED_REPOSITORIES
 
-| Project / System | Domain | What It Does |
+| ID | System / Repository | Architecture & Focus |
 | :--- | :--- | :--- |
-| **Autonomous SOC Pipeline** | `Multi-Agent AI` · `SecOps` | 5-agent Python pipeline (18k+ LOC, 1,400+ tests) for Microsoft Sentinel & Defender XDR with HITL governance; achieves `< 8 min` initial alert containment. |
-| **StreamLog-RAG** | `Security RAG` · `IR` | 4-channel ensemble retriever (BM25, dense ANN, IOC exact-match, temporal scan) with RRF fusion, temporal decay, and hot/cold (`HNSW`/`IVF-PQ`) shards across 12 MITRE ATT&CK tactics. |
-| **QSPM & Post-Quantum PKI** | `PQC` · `Cryptography` | Quantum-Secure Posture Management scoring framework + NIST-aligned PQC PKI deployment (`EJBCA`, `SignServer`, `Bouncy Castle`). |
-| **Cyber Recovery Framework** | `Ransomware` · `Resilience` | Entropy-based ransomware anomaly detection + automated `Rubrik` / `VMware vSphere` recovery restoring full service in `< 5 min`. |
-| **ScanHere4U** | `Offensive` · `ASM` | Automated attack surface enumeration and penetration testing platform. |
-| **Quantum-Routing Reverse Proxy** | `Systems` · `Quantum` | NGINX-style reverse proxy prototype routing quantum workloads to quantum co-processors. |
+| `01` | **[`interdict.in`](https://interdict.in)** · `Autonomous_SOC` | Sovereign multi-agent SOC automation on Microsoft Sentinel & Azure AI Foundry with policy-gated remediation. |
+| `02` | **[`lotl-telemetry-eval-audit`](https://github.com/IamVigneshk/lotl-telemetry-eval-audit)** | Diagnostic audit suite, `pySigma` evaluation, DARPA OpTC dense probes, and blinded 100-event adjudication manifests. |
+| `03` | **[`graph-security-dashboard`](https://github.com/IamVigneshk/graph-security-dashboard)** | Autonomous security graph dashboard powered by **Kùzu DB** and a custom **MCP Server**. |
+| `04` | **[`Threat_Detection_Arch`](https://github.com/IamVigneshk/Threat_Detection_Arch)** | Interactive architecture for autonomous threat detection & response using a **Dual-RAG Cyber Knowledge Brain**. |
+| `05` | **`VenomXObfuscation`** · **`APK_Obsufucation`** | Payload & binary obfuscation research across TypeScript, Python, and C++. |
+| `06` | **[`PQC`](https://github.com/IamVigneshk/PQC)** | Post-Quantum Cryptography exploration, migration scoring, and PKI tooling. |
 
 ---
 
-### ⚙️ Technical Arsenal
+### `04 /` STACK_MATRIX
 
-<details open>
-<summary><b>Click to collapse/expand stack</b></summary>
-<br/>
-
-- **Security AI & Retrieval:** `Python` · `FastAPI` · `Multi-Agent Orchestration` · `Hybrid RAG (BM25 + Dense + RRF)` · `Graph RAG (Kùzu, Neo4j)` · `MCP` · `ONNX Runtime` · `HNSW / IVF-PQ`
-- **SecOps & Detection Engineering:** `Microsoft Sentinel (KQL)` · `Defender XDR` · `CrowdStrike Falcon` · `Splunk` · `Elastic` · `Cribl` · `Sigma / pySigma` · `Sysmon` · `Azure (ACA, Logic Apps, Functions)`
-- **Offensive, Forensics & PQC:** `CompTIA PenTest+` · `Burp Suite` · `Metasploit` · `BloodHound` · `Volatility` · `Suricata` · `Wireshark` · `NIST PQC` · `EJBCA` · `SignServer`
-
-</details>
+```text
+[ SECURITY AI ]  Multi-Agent Orchestration · Hybrid RAG (BM25 + Dense + RRF) · Graph RAG (Kùzu / Neo4j) · MCP · ONNX
+[ SECOPS/DETECT] Microsoft Sentinel (KQL) · Defender XDR · Sigma / pySigma · Sysmon · Splunk · Cribl · Suricata
+[ OFFENSIVE/PQC] Penetration Testing · Obfuscation · BloodHound · Volatility · Burp Suite · NIST PQC · EJBCA
+[ CORE ]         Python · FastAPI · TypeScript · SQL · KQL · Bash
+```
 
 ---
 
-### 📊 3D Contribution Profile
+### `05 /` 3D_CONTRIBUTION_PROFILE
 
 <div align="center">
   <picture>
@@ -88,31 +83,23 @@ I care about **why security systems fail in reality**, not just benchmark number
 
 ---
 
-### 📈 GitHub Telemetry
+### `06 /` GITHUB_TELEMETRY_&_SNAKE
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=IamVigneshk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399&icon_color=34d399" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamVigneshk&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=34d399" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=IamVigneshk&show_icons=true&theme=dark&bg_color=0B0C0C&border_color=45FF80&title_color=16FF57&icon_color=45FF80&text_color=F2F5F6&border_radius=0" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IamVigneshk&layout=compact&theme=dark&bg_color=0B0C0C&border_color=45FF80&title_color=16FF57&text_color=F2F5F6&border_radius=0" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=IamVigneshk&theme=tokyonight&hide_border=true&background=0d1117&ring=34d399&fire=34d399&currStreakLabel=34d399" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=IamVigneshk&theme=dark&background=0B0C0C&border=45FF80&ring=16FF57&fire=16FF57&currStreakLabel=16FF57&border_radius=0" alt="GitHub Streak" />
 
-</div>
+<br/><br/>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake.svg" />
+</picture>
 
-### 🐍 Contribution Snake & Quote
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/IamVigneshk/IamVigneshk/output/github-contribution-grid-snake.svg" />
-  </picture>
-
-  <br/><br/>
-
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote" />
 </div>
